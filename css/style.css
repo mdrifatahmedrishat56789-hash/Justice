@@ -1,0 +1,137 @@
+nav{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+nav ul{
+    display: flex;
+    gap: 30px;   
+    list-style: none;
+    color: #707070;
+    font-size: 16px;
+}
+nav ul a{
+    text-decoration: none;
+    color: #707070;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+}
+.btn{
+    width: 220px;
+    border: none;
+    border-radius: 8px;    
+}
+.btnn{
+    border: none;
+    border-radius: 8px; 
+    padding: 18px 29px;
+    color: #FFFFFF;
+    background-color: #B68C5A;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 50px;
+}
+
+.legal-solution{
+    width: 1170px;
+    text-align: center;
+    margin: 0 auto;
+    background-image:  url(/images/Rectangle\ 5.png), url(/images/banner.png);  
+    background-repeat: no-repeat;  
+}
+.Provide{
+    padding-top: 104px;
+    width: 692px;
+    padding-left: 230px;
+}
+.Provide h1{
+    font-family: "EB Garamond", serif;
+    font-weight: 800;
+    font-size: 72px;
+    line-height: 85px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+.Provide p{
+    font-size: 16px;
+    color: #E7E7E7;
+    line-height: 26px;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 32px;   
+}
+.search-button{
+    display: flex;
+    gap: 24px;
+    padding-left: 248px;
+    padding-bottom: 104px;
+}
+.search-text{
+    background-color: #FFFFFF;
+    font-size: 16px;
+    color: #A0A0A0;
+    border: none;
+    border-radius: 8px;
+    width: 500px;
+    height: 64px;
+    padding-top: 19px;
+    padding-left: 20px;
+    padding-right: 314px;
+    padding-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.legal-practice{
+    align-items: center;
+    width: 714px;
+    margin: 0 auto;
+}
+.legal-practice h1{
+    text-align: center;
+    font-family: "EB Garamond", serif;
+    font-size: 40px;
+    font-weight: 800;
+}
+.legal-practice p{
+    text-align: center;
+    font-size: 16px;
+    line-height: 24px;
+    color: #707070;
+}
+.card{
+    width: 350px;
+    height: 480px;
+    background-color: #E7E7E7;    
+}
+.card-info{
+    padding-left: 51px;
+    padding-right: 72px;
+    padding-top: 56px;
+    padding-bottom: 74px;
+    align-items: center;
+}
+.card-info h3{
+    text-align: center;
+    font-size: 32px;
+    font-family: "EB Garamond", serif;
+    font-weight: 800;
+
+}
+.card-info p{
+    text-align: center;
+    font-size: 16px;
+    line-height: 26px;
+    color: #707070;
+    font-family: "Poppins", sans-serif;
+
+}
+.card-info img{
+    padding-left: 80px;
+}
+.card-position{
+    margin: 0 auto;
+    justify-items: center; 
+    gap: 20px;   
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+
+}
